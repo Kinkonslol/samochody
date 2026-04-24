@@ -1,0 +1,4 @@
+kw1 SELECT `marka`, `model`, `cena` FROM `pojazdy` WHERE marka = "BM" GROUP BY cena ASC;
+kw2 SELECT `marka`, `model`, `cena`, AVG(cena), MAX(cena) FROM `pojazdy` WHERE model = "meta";
+kw3 SELECT pojazdy.marka, pojazdy.model, kolory.nazwa, pojazdy.cena FROM `pojazdy` JOIN kolory ON pojazdy.id = kolory.id WHERE model = "alfa";
+kw4 SELECT `marka`, `model`, `cena` FROM `pojazdy` GROUP BY RAND() LIMIT 2;
